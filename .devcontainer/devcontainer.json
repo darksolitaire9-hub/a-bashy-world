@@ -1,0 +1,19 @@
+{
+  "name": "a-bashy-world",
+  "image": "debian:bookworm-slim",
+
+  // Install common tools (bash, git, curl)
+  "features": {
+    "ghcr.io/devcontainers/features/common-utils:2": {
+      "installZsh": false,    // Keeps it bash-focused
+      "username": "vscode"
+    }
+  },
+
+  // Ensures VS Code uses Bash
+  "settings": {
+    "terminal.integrated.defaultProfile.linux": "bash"
+  },
+
+  "remoteUser": "vscode"
+}
